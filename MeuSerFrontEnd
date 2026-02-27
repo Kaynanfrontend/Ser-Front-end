@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Meu Projeto</title>
+</head>
+
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #c0bfbf;
+        margin: 0px;
+    }
+
+    header {
+        background-image: url(imagens/bg-4.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 800px;
+        background-position: center;
+        border-top: red solid 2px;
+        text-align: center;
+    }
+
+    ul {
+        text-align: right;
+        margin: 50px 50px 0 0;
+    }
+
+    ul li {
+        display: inline;
+        background-color: rgb(0,0,0, 0.3);
+        border: white solid 2px;
+        margin-left: 12px;
+        padding: 14px 20px;
+        border-radius: 10px;
+    }
+
+    .menu {
+        text-decoration: none;
+        color: rgb(255, 0, 0);
+    }
+
+    a:active {
+        color: rgb(255, 255, 255);
+    }
+
+    .h1 {
+        margin-top: 300px;
+        text-transform: uppercase;
+        color: white;
+        font-size: 70px;
+        text-shadow: 5px 5px 5px red;
+    }
+
+    .p {
+        color: white;
+        background-color: rgb(0,0,0, 0.5);
+        display: inline-block;
+        padding: 10px 20px;
+        border-bottom: 2px solid white;
+    }
+
+    main {
+        padding: 10px 100px;
+    }
+
+    .h2 {
+        text-align: center;
+        color: white;
+        margin-bottom: 30px;
+        text-transform: uppercase;
+        text-decoration: underline;
+    }
+
+    section {
+        background-color: aliceblue;
+        margin: 40px 0;
+        min-width: 300px;
+        /* border: 2px solid black; */
+        /* border-radius: 10px; */
+    }
+
+    article {
+        padding: 20px 20px;
+        
+    }
+
+    article h1{
+        text-transform: uppercase;
+        margin: 0;
+        background-color: rgb(232, 232, 232);
+        color: rgb(0, 0, 0);
+        /* text-shadow: 3px 3px 5px black; */
+        border: 2px solid rgb(214, 214, 214);
+        border-radius: 10px;
+        padding-left: 10px;
+    }
+
+    .Clique {
+        background-color: #00000033;
+        padding: 8px;
+        border-radius: 4px;
+        color: red;
+        text-decoration: none;
+    }
+
+    footer {
+        background-color: black;
+        padding: 40px 0;
+        color: white;
+        text-align: center;
+    }
+</style>
+<body>
+    <header>
+        
+        <nav>
+            <ul>
+                <li><a href="#" class="menu">Inicio</a></li>
+                <li><a href="#" class="menu">Blog</a></li>
+                <li><a href="#" class="menu">Cursos</a></li>
+            </ul>
+        </nav>
+        <h1 class="h1">Cursos serfrontend</h1>
+        <p class="p">Tudo o que precisa saber para iniciar na carreira</p>
+    </header>
+
+    <main>
+        <h2 class="h2">Bem vindo a SerFrontend</h2>
+        <section>
+            <article>
+                <h1>html</h1>
+                <p>(Linguagem de Marcação de HiperTexto) é o bloco de construção mais básico da web. Define o significado e a estrutura do conteúdo da web. Outras tecnologias além do HTML geralmente são usadas para descrever a aparência/apresentação (CSS) ou a funcionalidade/comportamento (JavaScript) de uma página da web.</p>
+                <a href="#" class="Clique">Clique Aqui</a>
+            </article>
+        </section>
+
+        <section>
+            <article>
+                <h1>css</h1>
+                <p>(Cascading Style Sheets ou Folhas de Estilo em Cascata) é uma linguagem de estilo (en-US) usada para descrever a apresentação de um documento escrito em HTML ou em XML (incluindo várias linguagens em XML como SVG, MathML ou XHTML). O CSS descreve como elementos são mostrados na tela, no papel, na fala ou em outras mídias.
+Saiba Mais</p>
+                <a href="#" class="Clique">Clique Aqui</a>
+            </article>
+        </section>
+
+        <section>
+            <article>
+                <h1>JavaScript</h1>
+                <p>(às vezes abreviado para JS) é uma linguagem leve, interpretada e baseada em objetos com funções de primeira classe, mais conhecida como a linguagem de script para páginas Web, mas usada também em vários outros ambientes sem browser, tais como node.js, Apache CouchDB e Adobe Acrobat. O JavaScript é uma linguagem baseada em protótipos, multi-paradigma e dinâmica, suportando estilos de orientação a objetos, imperativos e declarativos (como por exemplo a programação funcional). Saiba mais sobre o JavaScript.</p>
+                <a href="#" class="Clique">Clique Aqui</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>Copyright &copy; 2026 </footer>
+</body>
+</html>
